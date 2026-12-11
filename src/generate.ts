@@ -79,11 +79,11 @@ async function callClaude(env: Env, prompt: string): Promise<{
       'anthropic-version': '2023-06-01',
     },
     body: JSON.stringify({
-      model: 'claude-sonnet-4-20250514',
-      max_tokens: 8000,
+      model: 'claude-sonnet-5-5',
+      max_tokens: 16000,
       messages: [{ role: 'user', content: prompt }],
     }),
-    signal: AbortSignal.timeout(120000),
+    signal: AbortSignal.timeout(300000),
   });
 
   if (!resp.ok) {
@@ -93,10 +93,15 @@ async function callClaude(env: Env, prompt: string): Promise<{
 
   const data = await resp.json() as {
     content: Array<{ type: string; text: string }>;
+    stop_reason?: string;
     usage?: { input_tokens: number; output_tokens: number };
   };
 
+  if (data.stop_reason === 'refusal') throw new Error('Claude declined this topic');
+  if (data.stop_reason === 'max_tokens') throw new Error('Claude reply was cut off; raise max_tokens');
+
   const text = data.content?.find(c => c.type === 'text')?.text || '';
+  if (!text) throw new Error('Claude returned no text');
 
   const metaMatch = text.match(/<!--META:(.*?)-->/s);
   let description = '';

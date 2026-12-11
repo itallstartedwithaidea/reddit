@@ -35,7 +35,8 @@ export async function generateHeroImage(
     }
 
     const key = `heroes/${slug}.png`;
-    const imageData = result as ArrayBuffer;
+    // The model returns a stream of unknown length, which R2 refuses, so read it first
+    const imageData = await new Response(result as unknown as ReadableStream).arrayBuffer();
     await env.BLOG_ASSETS.put(key, imageData, {
       httpMetadata: { contentType: 'image/png' },
     });

@@ -4,16 +4,16 @@ Welcome to the comprehensive wiki for the Reddit-Sourced PPC Blog Engine. This w
 
 ## Table of Contents
 
-1. **[Getting Started](Getting-Started)** — Prerequisites, installation, first run
-2. **[Architecture Deep Dive](Architecture)** — How every component works
-3. **[Configuration Guide](Configuration)** — All settings, secrets, and tuning options
-4. **[Template Customization](Template-Customization)** — How to match your site's design
-5. **[Topic Classification](Topic-Classification)** — The 12 PPC clusters and how to add more
-6. **[Deployment Guide](Deployment)** — Cloudflare resource setup, step by step
-7. **[Monitoring & Alerts](Monitoring)** — Notifications, budget alerts, error handling
-8. **[SEO Best Practices](SEO-Best-Practices)** — JSON-LD, sitemaps, IndexNow, E-E-A-T
-9. **[Troubleshooting](Troubleshooting)** — Common issues and fixes
-10. **[FAQ](FAQ)** — Frequently asked questions
+1. **[Getting Started](Getting-Started.md)** — Prerequisites, installation, first run
+2. **[Architecture Deep Dive](Architecture.md)** — How every component works
+3. **[Configuration Guide](Configuration.md)** — All settings, secrets, and tuning options
+4. **[Template Customization](Template-Customization.md)** — How to match your site's design
+5. **[Topic Classification](Topic-Classification.md)** — The 12 PPC clusters and how to add more
+6. **[Deployment Guide](Deployment.md)** — Cloudflare resource setup, step by step
+7. **[Monitoring & Alerts](Monitoring.md)** — Notifications, budget alerts, error handling
+8. **[SEO Best Practices](SEO-Best-Practices.md)** — JSON-LD, sitemaps, IndexNow, E-E-A-T
+9. **[Troubleshooting](Troubleshooting.md)** — Common issues and fixes
+10. **[FAQ](FAQ.md)** — Frequently asked questions
 
 ## Quick Links
 

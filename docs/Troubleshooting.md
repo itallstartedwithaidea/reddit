@@ -68,7 +68,7 @@ curl "https://blog-engine.YOUR_SUBDOMAIN.workers.dev/status?key=YOUR_CRON_SECRET
 **Cause**: API key invalid, rate limit, or model unavailable.
 
 **Solution**:
-- Verify your key: `curl https://api.anthropic.com/v1/messages -H "x-api-key: YOUR_KEY" -H "anthropic-version: 2023-06-01" -H "content-type: application/json" -d '{"model":"claude-sonnet-4-20250514","max_tokens":10,"messages":[{"role":"user","content":"hi"}]}'`
+- Verify your key: `curl https://api.anthropic.com/v1/messages -H "x-api-key: YOUR_KEY" -H "anthropic-version: 2023-06-01" -H "content-type: application/json" -d '{"model":"claude-sonnet-5-5","max_tokens":1000,"messages":[{"role":"user","content":"hi"}]}'`
 - The error is logged in the `posts` table `error_message` column
 
 ### Email/SMS not arriving
