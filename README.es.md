@@ -69,9 +69,7 @@ Este proyecto existe gracias a las increíbles comunidades de profesionales PPC 
 ### Temas en Quora
 
 - [Google Ads (Quora)](https://www.quora.com/topic/Google-Ads) — Preguntas y respuestas sobre estrategias de Google Ads
-- [PPC Advertising (Quora)](https://www.quora.com/topic/Pay-Per-Click-Advertising) — Discusiones sobre pago por clic
 - [Digital Marketing (Quora)](https://www.quora.com/topic/Digital-Marketing) — Preguntas y respuestas de marketing general
-- [SEM (Quora)](https://www.quora.com/topic/Search-Engine-Marketing-SEM) — Marketing en motores de búsqueda
 
 ### Herramientas open source referenciadas
 

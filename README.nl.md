@@ -69,9 +69,7 @@ Dit project bestaat dankzij de geweldige PPC-gemeenschappen op Reddit, LinkedIn,
 ### Quora-onderwerpen
 
 - [Google Ads (Quora)](https://www.quora.com/topic/Google-Ads) — Vragen en antwoorden over Google Ads-strategie
-- [PPC Advertising (Quora)](https://www.quora.com/topic/Pay-Per-Click-Advertising) — Pay-per-click-discussies
 - [Digital Marketing (Quora)](https://www.quora.com/topic/Digital-Marketing) — Brede marketing Q&A
-- [SEM (Quora)](https://www.quora.com/topic/Search-Engine-Marketing-SEM) — Zoekmachinemarketing
 
 ### Gerefereerde open-source tools
 

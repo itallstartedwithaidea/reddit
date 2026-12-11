@@ -69,9 +69,7 @@
 ### Темы на Quora
 
 - [Google Ads (Quora)](https://www.quora.com/topic/Google-Ads) — Вопросы и ответы по стратегиям Google Ads
-- [PPC Advertising (Quora)](https://www.quora.com/topic/Pay-Per-Click-Advertising) — Обсуждения контекстной рекламы
 - [Digital Marketing (Quora)](https://www.quora.com/topic/Digital-Marketing) — Общие вопросы маркетинга
-- [SEM (Quora)](https://www.quora.com/topic/Search-Engine-Marketing-SEM) — Маркетинг в поисковых системах
 
 ### Упомянутые open-source инструменты
 

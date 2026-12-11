@@ -69,9 +69,7 @@
 ### Quora 话题
 
 - [Google Ads (Quora)](https://www.quora.com/topic/Google-Ads) — Google Ads 策略问答
-- [PPC Advertising (Quora)](https://www.quora.com/topic/Pay-Per-Click-Advertising) — 按点击付费讨论
 - [Digital Marketing (Quora)](https://www.quora.com/topic/Digital-Marketing) — 广义营销问答
-- [SEM (Quora)](https://www.quora.com/topic/Search-Engine-Marketing-SEM) — 搜索引擎营销
 
 ### 引用的开源工具
 

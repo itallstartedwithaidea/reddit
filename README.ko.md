@@ -69,9 +69,7 @@
 ### Quora 주제
 
 - [Google Ads (Quora)](https://www.quora.com/topic/Google-Ads) — Google Ads 전략 Q&A
-- [PPC Advertising (Quora)](https://www.quora.com/topic/Pay-Per-Click-Advertising) — 클릭당 지불 토론
 - [Digital Marketing (Quora)](https://www.quora.com/topic/Digital-Marketing) — 마케팅 전반 Q&A
-- [SEM (Quora)](https://www.quora.com/topic/Search-Engine-Marketing-SEM) — 검색 엔진 마케팅
 
 ### 참조된 오픈소스 도구
 
